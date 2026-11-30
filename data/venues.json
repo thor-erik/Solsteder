@@ -3225,7 +3225,7 @@
     "facing": null,
     "openingHours": {
       "open": 15,
-      "close": 24
+      "close": 23
     },
     "buildingOsmId": null,
     "googlePlaceId": "ChIJyx8Mfm9uQUYRHvY8R4ox2Bo",
@@ -3234,15 +3234,15 @@
     "openingHoursWeekly": {
       "2": {
         "open": 16,
-        "close": 24
+        "close": 23
       },
       "3": {
         "open": 16,
-        "close": 24
+        "close": 23
       },
       "4": {
         "open": 16,
-        "close": 24
+        "close": 23
       },
       "5": {
         "open": 15,
@@ -3854,7 +3854,7 @@
       },
       "4": {
         "open": 14,
-        "close": 24
+        "close": 23
       },
       "5": {
         "open": 14,
