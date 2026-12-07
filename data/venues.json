@@ -316,7 +316,7 @@
     "facing": null,
     "openingHours": {
       "open": 11.5,
-      "close": 22
+      "close": 23
     },
     "buildingOsmId": null,
     "googlePlaceId": "ChIJtWx6zIduQUYRgF6rQN56ydo",
@@ -325,27 +325,27 @@
     "openingHoursWeekly": {
       "1": {
         "open": 11.5,
-        "close": 22
+        "close": 23
       },
       "2": {
         "open": 11.5,
-        "close": 22
+        "close": 23
       },
       "3": {
         "open": 11.5,
-        "close": 22
+        "close": 23
       },
       "4": {
         "open": 11.5,
-        "close": 22
+        "close": 23
       },
       "5": {
         "open": 11.5,
-        "close": 22
+        "close": 23
       },
       "6": {
         "open": 12,
-        "close": 22
+        "close": 23
       }
     },
     "hoursSource": "google",
@@ -1002,6 +1002,10 @@
         "open": 12,
         "close": 20
       },
+      "2": {
+        "open": 12,
+        "close": 21
+      },
       "3": {
         "open": 12,
         "close": 21
@@ -1112,7 +1116,7 @@
       },
       "5": {
         "open": 11.5,
-        "close": 1.5
+        "close": 2
       },
       "6": {
         "open": 12,
@@ -1405,6 +1409,10 @@
     "facingSource": null,
     "businessStatus": "OPERATIONAL",
     "openingHoursWeekly": {
+      "0": {
+        "open": 12,
+        "close": 21
+      },
       "1": {
         "open": 11,
         "close": 24
@@ -3134,7 +3142,7 @@
       },
       "2": {
         "open": 15,
-        "close": 21.5
+        "close": 0.5
       },
       "3": {
         "open": 12,
@@ -4719,6 +4727,10 @@
     "facingSource": null,
     "businessStatus": "OPERATIONAL",
     "openingHoursWeekly": {
+      "0": {
+        "open": 16,
+        "close": 21
+      },
       "1": {
         "open": 11,
         "close": 22
@@ -6682,7 +6694,7 @@
     "rating": 3.4,
     "facing": null,
     "openingHours": {
-      "open": 12,
+      "open": 17,
       "close": 22
     },
     "openingHoursWeekly": {
@@ -6699,7 +6711,7 @@
         "close": 3
       },
       "6": {
-        "open": 12,
+        "open": 17,
         "close": 3
       }
     },
