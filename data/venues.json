@@ -3846,11 +3846,11 @@
     "openingHoursWeekly": {
       "0": {
         "open": 14,
-        "close": 23
+        "close": 22
       },
       "1": {
         "open": 14,
-        "close": 23
+        "close": 22
       },
       "2": {
         "open": 14,
@@ -8893,37 +8893,33 @@
     "rating": 4.1,
     "facing": null,
     "openingHours": {
-      "open": 10,
-      "close": 18
+      "open": 11,
+      "close": 16
     },
     "openingHoursWeekly": {
       "0": {
-        "open": 10,
-        "close": 18
-      },
-      "1": {
-        "open": 10,
-        "close": 18
+        "open": 11,
+        "close": 16
       },
       "2": {
-        "open": 10,
-        "close": 18
+        "open": 11,
+        "close": 16
       },
       "3": {
-        "open": 10,
-        "close": 18
+        "open": 11,
+        "close": 16
       },
       "4": {
-        "open": 10,
-        "close": 18
+        "open": 11,
+        "close": 16
       },
       "5": {
-        "open": 10,
-        "close": 18
+        "open": 11,
+        "close": 16
       },
       "6": {
-        "open": 10,
-        "close": 18
+        "open": 11,
+        "close": 16
       }
     },
     "buildingOsmId": null,
