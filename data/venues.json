@@ -572,7 +572,7 @@
     "facing": null,
     "openingHours": {
       "open": 11,
-      "close": 22
+      "close": 16
     },
     "buildingOsmId": null,
     "googlePlaceId": "ChIJCU6jUZ9vQUYRcZNY_OdXdNQ",
@@ -585,23 +585,11 @@
       },
       "2": {
         "open": 11,
-        "close": 22
+        "close": 16
       },
       "3": {
         "open": 11,
-        "close": 22
-      },
-      "4": {
-        "open": 11,
-        "close": 22
-      },
-      "5": {
-        "open": 11,
-        "close": 22
-      },
-      "6": {
-        "open": 12,
-        "close": 22
+        "close": 16
       }
     },
     "hoursSource": "google",
@@ -1100,11 +1088,11 @@
       },
       "1": {
         "open": 11.5,
-        "close": 1
+        "close": 24
       },
       "2": {
         "open": 11.5,
-        "close": 1
+        "close": 24
       },
       "3": {
         "open": 11.5,
@@ -1116,11 +1104,11 @@
       },
       "5": {
         "open": 11.5,
-        "close": 2
+        "close": 1.5
       },
       "6": {
         "open": 12,
-        "close": 2
+        "close": 1.5
       }
     },
     "hoursSource": "google",
@@ -3340,6 +3328,10 @@
     "facingSource": null,
     "businessStatus": "OPERATIONAL",
     "openingHoursWeekly": {
+      "0": {
+        "open": 13,
+        "close": 17
+      },
       "1": {
         "open": 10,
         "close": 17
