@@ -1096,7 +1096,7 @@
       },
       "3": {
         "open": 11.5,
-        "close": 1
+        "close": 24
       },
       "4": {
         "open": 11.5,
@@ -1107,7 +1107,7 @@
         "close": 1.5
       },
       "6": {
-        "open": 12,
+        "open": 11.5,
         "close": 1.5
       }
     },
@@ -1604,37 +1604,41 @@
     "rating": 4,
     "facing": null,
     "openingHours": {
-      "open": 12,
-      "close": 24
+      "open": 10,
+      "close": 21
     },
     "buildingOsmId": null,
     "googlePlaceId": "ChIJQRXtti5vQUYRYw7CMt8oIS0",
     "facingSource": null,
     "businessStatus": "OPERATIONAL",
     "openingHoursWeekly": {
+      "0": {
+        "open": 10,
+        "close": 18
+      },
       "1": {
-        "open": 16,
-        "close": 23
+        "open": 10,
+        "close": 18
       },
       "2": {
-        "open": 12,
-        "close": 23
+        "open": 10,
+        "close": 18
       },
       "3": {
-        "open": 12,
-        "close": 23
+        "open": 10,
+        "close": 21
       },
       "4": {
-        "open": 12,
-        "close": 24
+        "open": 10,
+        "close": 21
       },
       "5": {
-        "open": 12,
-        "close": 24
+        "open": 10,
+        "close": 21
       },
       "6": {
-        "open": 12,
-        "close": 24
+        "open": 10,
+        "close": 21
       }
     },
     "hoursSource": "google",
@@ -2768,12 +2772,8 @@
         "open": 11,
         "close": 3.5
       },
-      "5": {
-        "open": 11,
-        "close": 3.5
-      },
       "6": {
-        "open": 11,
+        "open": 17,
         "close": 3.5
       }
     },
@@ -3503,7 +3503,7 @@
       }
     },
     "hoursSource": "google",
-    "businessStatus": "OPERATIONAL",
+    "businessStatus": "CLOSED_PERMANENTLY",
     "areaFine": "Tøyen"
   },
   {
@@ -3934,7 +3934,7 @@
     "buildingOsmId": null,
     "googlePlaceId": "ChIJnRudfgVtQUYR_xXPW_GJEPw",
     "facingSource": null,
-    "businessStatus": "OPERATIONAL",
+    "businessStatus": "CLOSED_PERMANENTLY",
     "openingHoursWeekly": {
       "0": {
         "open": 10,
@@ -4250,7 +4250,7 @@
     "buildingOsmId": null,
     "googlePlaceId": "ChIJW3ema0VvQUYRuYHm0lqr8qE",
     "facingSource": null,
-    "businessStatus": "OPERATIONAL",
+    "businessStatus": "CLOSED_TEMPORARILY",
     "openingHoursWeekly": {
       "2": {
         "open": 16.5,
